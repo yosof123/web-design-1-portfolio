@@ -1,0 +1,488 @@
+/* =========================
+   TODO 1: CSS Variables
+========================= */
+
+:root {
+    --primary: #4caf50;
+    --bg-dark: #0f0f1a;
+    --bg-card: #1a1a2e;
+    --text: #e0e0e0;
+    --radius: 12px;
+    --transition: all 0.3s ease;
+
+    --section-padding: 80px 8%;
+}
+
+
+/* إعدادات عامة */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: var(--bg-dark);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   TODO 2: Navbar Transitions
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: var(--bg-card);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-link {
+    color: var(--text);
+    font-size: 16px;
+    transition: var(--transition);
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+/* الخط السفلي */
+
+.nav-link::after {
+    content: "";
+    display: block;
+    height: 2px;
+    background: var(--primary);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.nav-link:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* =========================
+   TODO 3: Hero Animation
+========================= */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.hero-greeting {
+    color: var(--primary);
+    font-size: 22px;
+}
+
+.hero-name {
+    font-size: 55px;
+    color: var(--primary);
+    margin: 10px 0;
+}
+
+.hero-role {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero-desc {
+    max-width: 650px;
+    font-size: 17px;
+    color: #bdbdbd;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 12px 28px;
+    border-radius: var(--radius);
+    transition: var(--transition);
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(76, 175, 80, 0.4);
+}
+
+.btn-outline {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+
+/* حركة الظهور */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.anim-fade-1 {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.anim-fade-2 {
+    animation: fadeInUp 0.8s ease 0.2s both;
+}
+
+.anim-fade-3 {
+    animation: fadeInUp 0.8s ease 0.4s both;
+}
+
+.anim-fade-4 {
+    animation: fadeInUp 0.8s ease 0.6s both;
+}
+
+.anim-fade-5 {
+    animation: fadeInUp 0.8s ease 0.8s both;
+}
+
+
+/* =========================
+   TODO 6: Section Animations
+========================= */
+
+.skills-section {
+    padding: var(--section-padding);
+    animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.projects-section {
+    padding: var(--section-padding);
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.contact-section {
+    padding: var(--section-padding);
+    animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+
+/* عناوين الأقسام */
+
+.section-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-header h2 {
+    color: var(--primary);
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    color: #aaa;
+}
+
+
+/* =========================
+   TODO 4: Skills Cards
+========================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.skill-card {
+    background: var(--bg-card);
+    padding: 30px 20px;
+    border-radius: var(--radius);
+    text-align: center;
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3);
+    border-color: var(--primary);
+}
+
+.skill-icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+
+/* =========================
+   TODO 5: Projects Overlay
+========================= */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(76, 175, 80, 0.2);
+}
+
+.project-thumb {
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.project-card:hover .project-thumb img {
+    transform: scale(1.1);
+}
+
+/* الطبقة التي تظهر فوق الصورة */
+
+.project-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 15, 26, 0.88);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.project-card:hover .project-overlay,
+.project-card:focus-within .project-overlay {
+    opacity: 1;
+}
+
+.project-overlay h3 {
+    color: white;
+    font-size: 22px;
+}
+
+.btn-view {
+    background: var(--primary);
+    color: white;
+    padding: 8px 25px;
+    border-radius: var(--radius);
+    transition: var(--transition);
+}
+
+.btn-view:hover {
+    transform: scale(1.1);
+    background: #388e3c;
+}
+
+.project-body {
+    padding: 20px;
+    position: relative;
+}
+
+.project-body h3 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.project-body p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.project-badge {
+    display: inline-block;
+    margin-top: 12px;
+    background: rgba(76, 175, 80, 0.15);
+    color: var(--primary);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+
+/* =========================
+   Contact Section
+========================= */
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.contact-btn {
+    background: var(--bg-card);
+    color: var(--text);
+    padding: 15px 25px;
+    border-radius: var(--radius);
+    transition: var(--transition);
+    border: 1px solid #333;
+}
+
+.contact-btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   Footer
+========================= */
+
+.site-footer {
+    background: var(--bg-card);
+    text-align: center;
+    padding: 25px 10px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.site-footer p {
+    margin: 5px 0;
+}
+
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 900px) {
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-name {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-link {
+        font-size: 14px;
+    }
+
+    .hero-name {
+        font-size: 35px;
+    }
+
+    .hero-role {
+        font-size: 20px;
+    }
+
+    .hero-desc {
+        font-size: 15px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .section-header h2 {
+        font-size: 28px;
+    }
+
+    .skills-section,
+    .projects-section,
+    .contact-section {
+        padding: 55px 6%;
+    }
+  }
