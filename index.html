@@ -1,240 +1,144 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>معرض أعمال نور الحطاب</title>
-
+    <title>معرض أعمالي - نور جابر محمد الحطاب</title>
     <link rel="stylesheet" href="portfolio.css">
 </head>
-
 <body>
 
-    <!-- شريط التنقل -->
-    <nav class="navbar">
-        <div class="logo">معرض أعمالي</div>
-
-        <ul class="nav-links">
-            <li><a href="#hero" class="nav-link">الرئيسية</a></li>
-            <li><a href="#skills" class="nav-link">المهارات</a></li>
-            <li><a href="#projects" class="nav-link">المشاريع</a></li>
-            <li><a href="#contact" class="nav-link">تواصل معي</a></li>
-        </ul>
-    </nav>
-
-    <!-- القسم الرئيسي -->
-    <header class="hero" id="hero">
-
-        <p class="hero-greeting anim-fade-1">مرحباً، أنا</p>
-
-        <h1 class="hero-name anim-fade-2">نور الحطاب</h1>
-
-        <h2 class="hero-role anim-fade-3">
-            طالبة مهتمة بتطوير واجهات الويب
-        </h2>
-
-        <p class="hero-desc anim-fade-4">
-            أتعلم تصميم وتطوير مواقع الويب باستخدام HTML وCSS
-            وJavaScript، وأسعى إلى إنشاء تجارب ويب جميلة ومتجاوبة.
-        </p>
-
-        <div class="hero-buttons anim-fade-5">
-            <a href="#projects" class="btn btn-primary">شاهدي أعمالي</a>
-            <a href="#contact" class="btn btn-outline">تواصلي معي</a>
-        </div>
-
+    <header class="navbar">
+        <a href="#hero" class="logo">معرض أعمالي</a>
+        <nav aria-label="التنقل الرئيسي">
+            <ul class="nav-list">
+                <li><a href="#hero" class="nav-link">الرئيسية</a></li>
+                <li><a href="#skills" class="nav-link">المهارات</a></li>
+                <li><a href="#projects" class="nav-link">المشاريع</a></li>
+                <li><a href="#contact" class="nav-link">تواصل معي</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <!-- قسم المهارات -->
-    <section class="skills-section" id="skills">
+    <main>
+        <!-- القسم الرئيسي -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <p class="hero-greeting">مرحباً، أنا</p>
+                <h1 class="hero-title">نور جابر محمد الحطاب</h1>
+                <p class="hero-role">مطوّرة واجهات أمامية (Front-End)</p>
+                <p class="hero-desc">
+                    أصمم تجارب ويب جميلة ومتجاوبة ومتحركة باستخدام تقنيات CSS الحديثة.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">شاهد أعمالي</a>
+                    <a href="#contact" class="btn btn-outline">تواصل معي</a>
+                </div>
+            </div>
+        </section>
 
-        <div class="section-header">
-            <h2>مهاراتي</h2>
-            <p>التقنيات والأدوات التي أتعلمها وأستخدمها</p>
-        </div>
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-                <span class="skill-icon">🖥️</span>
-                <h3>HTML5</h3>
-                <p>بناء صفحات الويب وتنظيم المحتوى.</p>
+        <!-- قسم المهارات -->
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <h2>مهاراتي</h2>
+                <p>التقنيات والأدوات التي أعمل بها</p>
             </div>
 
-            <div class="skill-card">
-                <span class="skill-icon">🎨</span>
-                <h3>CSS3</h3>
-                <p>تنسيق الصفحات والألوان والحركات.</p>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <span class="skill-icon" aria-hidden="true">🖥</span>
+                    <h3>HTML5</h3>
+                    <p>وسوم دلالية وإمكانية الوصول</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon" aria-hidden="true">🎨</span>
+                    <h3>CSS3</h3>
+                    <p>الحركات، Grid، Flexbox</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon" aria-hidden="true">⚡</span>
+                    <h3>JavaScript</h3>
+                    <p>ES6+، والتعامل مع DOM</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon" aria-hidden="true">🛠</span>
+                    <h3>Git &amp; GitHub</h3>
+                    <p>إدارة الإصدارات والعمل الجماعي</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon" aria-hidden="true">📱</span>
+                    <h3>التصميم المتجاوب</h3>
+                    <p>البدء بتصميم الهاتف أولاً</p>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-icon" aria-hidden="true">🌟</span>
+                    <h3>Bootstrap</h3>
+                    <p>بناء الواجهات بسرعة</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- قسم المشاريع -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <h2>مشاريعي</h2>
+                <p>بعض أعمالي الحديثة</p>
             </div>
 
-            <div class="skill-card">
-                <span class="skill-icon">⚡</span>
-                <h3>JavaScript</h3>
-                <p>إضافة التفاعل إلى صفحات الويب.</p>
-            </div>
-
-            <div class="skill-card">
-                <span class="skill-icon">🛠️</span>
-                <h3>Git & GitHub</h3>
-                <p>التعرف على إدارة الأكواد والمشاريع.</p>
-            </div>
-
-            <div class="skill-card">
-                <span class="skill-icon">📱</span>
-                <h3>التصميم المتجاوب</h3>
-                <p>تصميم مواقع مناسبة للهاتف والحاسوب.</p>
-            </div>
-
-            <div class="skill-card">
-                <span class="skill-icon">🌟</span>
-                <h3>Bootstrap</h3>
-                <p>التعرف على أدوات بناء واجهات المواقع.</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- قسم المشاريع -->
-    <section class="projects-section" id="projects">
-
-        <div class="section-header">
-            <h2>مشاريعي ونماذج للإلهام</h2>
-            <p>نماذج لمجالات تصميم وتطوير مواقع الويب</p>
-        </div>
-
-        <div class="projects-grid">
-
-            <!-- المشروع الأول -->
-            <div class="project-card">
-
-                <div class="project-thumb">
-                    <img
-                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
-                        alt="تصميم وبرمجة موقع إلكتروني">
-
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img src="Nour.jpg" alt="لوحة تحكم متجر إلكتروني" class="project-img">
                     <div class="project-overlay">
-                        <h3>متجر إلكتروني</h3>
-                        <a href="https://www.shopify.com/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="btn-view">
-                            عرض
-                        </a>
+                        <h3>لوحة تحكم متجر إلكتروني</h3>
+                        <p>HTML، CSS، JavaScript</p>
+                        <a href="#" class="btn btn-primary">عرض المشروع</a>
                     </div>
-                </div>
+                </article>
 
-                <div class="project-body">
-                    <h3>نموذج متجر إلكتروني</h3>
-                    <p>HTML، CSS، JavaScript</p>
-                    <span class="project-badge">المشروع 1</span>
-                </div>
-
-            </div>
-
-            <!-- المشروع الثاني -->
-            <div class="project-card">
-
-                <div class="project-thumb">
-                    <img
-                        src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6"
-                        alt="شاشة برمجة وتطوير">
-
+                <article class="project-card">
+                    <img src="Nour.jpg" alt="تطبيق الطقس" class="project-img">
                     <div class="project-overlay">
                         <h3>تطبيق الطقس</h3>
-                        <a href="https://weather.com/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="btn-view">
-                            عرض
-                        </a>
+                        <p>JavaScript، الربط مع API</p>
+                        <a href="#" class="btn btn-primary">عرض المشروع</a>
                     </div>
-                </div>
+                </article>
 
-                <div class="project-body">
-                    <h3>نموذج تطبيق الطقس</h3>
-                    <p>JavaScript، API</p>
-                    <span class="project-badge">المشروع 2</span>
-                </div>
-
-            </div>
-
-            <!-- المشروع الثالث -->
-            <div class="project-card">
-
-                <div class="project-thumb">
-                    <img
-                        src="https://images.unsplash.com/photo-1519389950473-47ba0277781c"
-                        alt="فريق يعمل على مشروع تقني">
-
+                <article class="project-card">
+                    <img src="Nour.jpg" alt="صفحة تعريفية لتطبيق جوال" class="project-img">
                     <div class="project-overlay">
-                        <h3>تصميم واجهة تطبيق</h3>
-                        <a href="https://getbootstrap.com/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="btn-view">
-                            عرض
-                        </a>
+                        <h3>صفحة تعريفية لتطبيق جوال</h3>
+                        <p>HTML، CSS، Bootstrap</p>
+                        <a href="#" class="btn btn-primary">عرض المشروع</a>
                     </div>
-                </div>
+                </article>
+            </div>
+        </section>
 
-                <div class="project-body">
-                    <h3>صفحة تعريفية لتطبيق</h3>
-                    <p>HTML، CSS، Bootstrap</p>
-                    <span class="project-badge">المشروع 3</span>
-                </div>
-
+        <!-- قسم التواصل -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <h2>تواصل معي</h2>
+                <p>لا تتردد في التواصل معي للتعاون أو لمجرد دردشة ودية</p>
             </div>
 
-        </div>
-    </section>
+            <div class="contact-links">
+                <a href="mailto:yosof.s.1996@gmail.com" class="btn btn-outline">البريد الإلكتروني</a>
+                <a href="https://github.com/yosof123" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Twitter</a>
+            </div>
+        </section>
+    </main>
 
-    <!-- قسم التواصل -->
-    <section class="contact-section" id="contact">
-
-        <div class="section-header">
-            <h2>تواصل معي</h2>
-            <p>يسعدني استقبال رسائلكم واستفساراتكم</p>
-        </div>
-
-        <div class="contact-links">
-
-            <a href="mailto:yosof.s.1996@gmail.com"
-               class="contact-btn">
-                📧 البريد الإلكتروني
-            </a>
-
-            <a href="https://github.com/"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="contact-btn">
-                💻 GitHub
-            </a>
-
-            <a href="https://www.linkedin.com/"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="contact-btn">
-                🌐 LinkedIn
-            </a>
-
-        </div>
-
-    </section>
-
-    <!-- التذييل -->
     <footer class="site-footer">
-        <p>
-            صُمّم باستخدام HTML وCSS والحركات المتحركة
-        </p>
-
-        <p>
-            جامعة الأقصى - تصميم وإدارة مواقع الإنترنت 1
-        </p>
-
-        <p>© 2026 نور الحطاب</p>
+        <p>صُمّم بحركات CSS خالصة | جامعة الأقصى - تصميم وإدارة مواقع الإنترنت 1</p>
     </footer>
 
 </body>
-  </html>
+</html>
